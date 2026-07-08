@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6k0077/T/v1
+canonical_location: https://kanripo.org/bkk/KR6k0077/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6k0077_001-T.yaml, hash: 'sha256:8d5166b62ba637830f417bfc15a844c6b6ae73403e6fbd3009b2c37cc584db82'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0077_001-T.markers.yaml, hash: 'sha256:56878599443bf4b10b30a94af48dc2c46a8eec34ba5bfbe52f8414f7f1df1671'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2830
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0077_T_001-0001a04.h.1
+    span:
+    - body
+    - 0
+    - 2830
+  label: 梵網經開題
+  type: section
+  level: 2
+metadata:
+  title: 梵網經開題
+  identifiers:
+    krp: KR6k0077
+    canon: T
+    vol: '62'
+    'no': '2246'
+  tags:
+    kr-categories: KR6k
+  source:
+    repository: tls-texts
+    path: data/tls/KR6k0077.xml
+  edition:
+    short: T
+hash: sha256:7a04095f2bde43fa20b55b59bfc448cd6d3ccf0786260dd7b73baf791dc694db
